@@ -29,7 +29,7 @@ This project automates the generation of professional README.md files for codeba
 
 2. Run the script:
    ```bash
-   python generate_readme.py
+   python Readme_writer.py
    ```
 
 3. The generated `README.md` will be saved in your project directory.
